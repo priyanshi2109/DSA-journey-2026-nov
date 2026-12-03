@@ -64,18 +64,29 @@
 // }
 
 // or
-
+// agr kisi n ka 1 or n k alwa extra factor hai to wo number composite hai
 #include<iostream>
 using namespace std;
 int main(){
    int n ;
    cout<<"enter n: ";
    cin>>n;
-   int f =0;
-   for(int i =n/2;i>=1;i--){
-      cout<<i<<" ";
-      break;
-      
+   bool isPrime = true;
+      for(int i = 2;i<=n/2;i++){
+         if(n%i==0){
+            cout<<" this is composite number";
+            isPrime = false;
+            break;
+         }
+         if(n==1){cout<<"neitrher prime not composite";}
+          else if(isPrime == true){
+            cout<<"this is prime number";  
+         }
+            else{
+               cout<<"this is composite number";
+            }
    }
-}
+ 
+   }
+
 
